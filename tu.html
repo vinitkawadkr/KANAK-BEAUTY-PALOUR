@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kanak Beauty Parlour</title>
+
+<style>
+body{margin:0;font-family:"Poppins",Arial,sans-serif;background:#0f0f12;color:#e8e8e8}
+header{background:#0b0b0d;border-bottom:1px solid #9c7c37;text-align:center;padding:70px 20px}
+header h1{font-size:2.6rem;color:#f4d07f}
+.tag{color:#c6a65b}
+
+.section{max-width:1150px;margin:60px auto;padding:0 20px}
+.section h2{text-align:center;color:#f4d07f;margin-bottom:18px;letter-spacing:.5px}
+.card{background:#121217;border:1px solid #9c7c37;border-radius:16px;padding:22px;box-shadow:0 10px 30px rgba(0,0,0,.55)}
+
+/* Tabs */
+.tabs{display:flex;gap:10px;justify-content:center;margin-bottom:12px}
+.tab{padding:8px 16px;border:1px solid #9c7c37;border-radius:30px;cursor:pointer}
+.tab.active{background:#9c7c37;color:#000;font-weight:600}
+
+/* Galleries */
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.gallery-grid img{width:100%;height:270px;object-fit:cover;border-radius:12px;border:1px solid #9c7c37;transition:.3s}
+.gallery-grid img:hover{transform:scale(1.05)}
+
+/* Offers */
+.offer{background:#1a1a22;border:1px dashed #cfa84f;border-radius:14px;padding:14px;margin-bottom:10px}
+.offer strong{color:#f4d07f}
+
+/* Prices */
+.price-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.price-item{display:flex;justify-content:space-between;border-bottom:1px dashed #9c7c37;padding:6px 2px}
+
+/* Booking Form */
+form input,form textarea,form select{
+  width:100%;padding:10px;border-radius:10px;border:1px solid #9c7c37;
+  background:#0d0d11;color:#fff;margin-top:6px
+}
+button{background:#cfa84f;border:none;padding:10px 18px;border-radius:30px;margin-top:8px;font-weight:600;cursor:pointer}
+button:hover{opacity:.85}
+
+/* Testimonials */
+.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.review{background:#1c1c23;border-left:5px solid #cfa84f;border-radius:12px;padding:14px}
+
+/* Contact */
+.contact a{color:#f4d07f;text-decoration:none;font-weight:600}
+
+footer{margin-top:60px;background:#0b0b0d;border-top:1px solid #9c7c37;text-align:center;padding:25px;color:#d8d8d8}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Kanak Beauty Parlour</h1>
+  <p class="tag">Premium Bridal • Party Makeup • Hair Styling • Skin Care</p>
+</header>
+
+
+<!-- SEPARATE GALLERIES -->
+<section class="section">
+  <h2>Our Portfolio</h2>
+
+  <div class="tabs">
+    <div class="tab active" data-gallery="bridal">Bridal</div>
+    <div class="tab" data-gallery="party">Party</div>
+    <div class="tab" data-gallery="hair">Hair Styling</div>
+    <div class="tab" data-gallery="mehendi">Mehendi</div>
+  </div>
+
+  <div class="card">
+    <!-- Bridal -->
+    <div class="gallery-grid gallery active" id="bridal">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY9MhFHZ1tPuvK6m31TPKv_v840r91EiEZ8Q&s">
+      <img src="https://i.pinimg.com/originals/d7/fd/b9/d7fdb98546ebc5cd304fd1dcbe05b904.jpg">
+      <img src="https://i.pinimg.com/736x/ca/27/6a/ca276a8984f445731beef2a57a59970c.jpg">
+      <img src="https://static.toiimg.com/imagenext/toiblogs/photo/readersblog/wp-content/uploads/2020/04/Indian-Bride-Feature-Image.jpg">
+    </div>
+
+    <!-- Party -->
+    <div class="gallery-grid gallery" id="party">
+      <img src="https://media.istockphoto.com/id/1336649728/photo/beautiful-traditional-indian-bride-getting-ready-for-her-wedding-day-by-makeup-artist.jpg?s=612x612&w=0&k=20&c=sFQRDldX1yYiyhPweZpKYNkTEyX5kIcWkdjFTSdwD2g=">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfl9b0M1zLOy3iNKzpXEQoHQ0HCUBQtn9WfA&s">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4DOTWP3F1bgzrCKrp2twV6ZIuZbT3iJpyag&s">
+    </div>
+
+    <!-- Hair -->
+    <div class="gallery-grid gallery" id="hair">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT62tdk_4Ku__oHVEt3FHuhtMgEbyv_Bjk43g&s">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa23vxThuszoFSQrCn0zOX3nDfwYv6OkF0Zw&s">
+    </div>
+
+    <!-- Mehendi -->
+    <div class="gallery-grid gallery" id="mehendi">
+      <img src="https://image.wedmegood.com/resized-nw/700X/wp-content/uploads/2022/11/cc564cacd0f59427449692b3f7d2f9b2.jpg">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlgSD78EqInIrZgPDZZBnjo_FUCVtNpFpT8Q&s">
+    </div>
+  </div>
+</section>
+
+
+<!-- OFFERS & PACKAGES -->
+<section class="section">
+  <h2>Special Offers & Bridal Packages</h2>
+  <div class="card">
+    <div class="offer"><strong>Bridal Premium Package — ₹12,999</strong><br>Bridal Makeup + Hairstyle + Draping + Lashes + HD Base</div>
+    <div class="offer"><strong>Engagement Glow Package — ₹6,999</strong><br>Makeup + Hairstyle + Facial + Hair Spa</div>
+    <div class="offer"><strong>Party Glam Combo — ₹2,999</strong><br>Party Makeup + Soft Curls + Light Lashes</div>
+  </div>
+</section>
+
+
+<!-- PRICE LIST -->
+<section class="section">
+  <h2>Service Price List</h2>
+  <div class="card price-list">
+    <div class="price-item"><span>Bridal Makeup</span><strong>₹7,999–₹14,999</strong></div>
+    <div class="price-item"><span>Party Makeup</span><strong>₹1,499–₹2,999</strong></div>
+    <div class="price-item"><span>Hair Styling</span><strong>₹799–₹1,999</strong></div>
+    <div class="price-item"><span>Facials & Skin Care</span><strong>₹999–₹2,499</strong></div>
+    <div class="price-item"><span>Mehendi</span><strong>₹499+</strong></div>
+  </div>
+</section>
+
+
+<!-- ONLINE BOOKING FORM -->
+<section class="section">
+  <h2>Online Booking Request</h2>
+  <div class="card">
+    <form method="POST" action="https://formsubmit.co/YOUR_EMAIL_HERE">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <select name="service" required>
+        <option value="">Select Service</option>
+        <option>Bridal Makeup</option>
+        <option>Engagement Makeup</option>
+        <option>Party Makeup</option>
+        <option>Hair Styling</option>
+        <option>Facial</option>
+      </select>
+      <input type="date" name="date" required>
+      <textarea name="message" rows="3" placeholder="Additional Details"></textarea>
+      <input type="hidden" name="_captcha" value="false">
+      <button type="submit">Submit Booking Request</button>
+    </form>
+  </div>
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section class="section">
+  <h2>Client Testimonials</h2>
+  <div class="testimonials">
+    <div class="review"><strong>Riya Sharma</strong><br>“Royal look, flawless finish — perfect bridal makeover!”</div>
+    <div class="review"><strong>Pooja Verma</strong><br>“Amazing experience, very professional and kind.”</div>
+    <div class="review"><strong>Neha Patel</strong><br>“The best bridal studio in Betul. Highly recommended.”</div>
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section class="section">
+  <h2>Contact & Booking</h2>
+  <div class="card contact">
+    <p>📍 Chandrashekhar Ward, Sadar Betul, Near Sai Mandir(BETUL)</p>
+    <p>📞 <a href="tel:918641074006">Call Now</a></p>
+    <p>💬 <a href="https://wa.me/918641074006">WhatsApp Booking</a></p>
+    <p>📸 <a href="https://instagram.com/kavita_kawadker_makeup_artist">Instagram Profile</a></p>
+  </div>
+</section>
+
+<footer>© 2025 Kanak Beauty Parlour • Royal Bridal & Beauty Studio</footer>
+
+
+<script>
+/* Gallery Tabs */
+const tabs=document.querySelectorAll(".tab");
+const galleries=document.querySelectorAll(".gallery");
+tabs.forEach(t=>{
+  t.onclick=()=>{
+    tabs.forEach(x=>x.classList.remove("active"));
+    galleries.forEach(g=>g.classList.remove("active"));
+    t.classList.add("active");
+    document.getElementById(t.dataset.gallery).classList.add("active");
+  };
+});
+</script>
+
+</body>
+</html>
